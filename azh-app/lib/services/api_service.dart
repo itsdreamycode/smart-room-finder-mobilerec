@@ -25,7 +25,7 @@ class ApiService {
   // web
 
    static const String baseUrl =
-    "https://crispy-meme-jj946jj9qq75hjq4g-8081.app.github.dev/api";
+    "https://automatic-potato-q9466qv46wgf4r55-8081.app.github.dev/api";
   
 
   // Android Emulator
